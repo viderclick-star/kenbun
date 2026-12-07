@@ -1,0 +1,18 @@
+{
+ "name": "KENBUN",
+ "short_name": "KENBUN",
+ "description": "Quản lý bán hàng thông minh",
+ "start_url": "./",
+ "scope": "./",
+ "display": "standalone",
+ "background_color": "#FFFFFF",
+ "theme_color": "#F2F2F7",
+ "icons": [
+  {
+   "src": "icon.png",
+   "sizes": "512x512",
+   "type": "image/png",
+   "purpose": "any"
+  }
+ ]
+}
